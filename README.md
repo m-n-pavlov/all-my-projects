@@ -2,11 +2,10 @@
 Витрина проектов и технических решений
 
 ## 🎓 Учебные проекты:
-* https://github.com/m-n-pavlov/skills-swap - платформа для взаимного обмена навыками - одностраничное веб-приложение (SPA) по модели «Я научу / Хочу научиться».
-* https://github.com/m-n-pavlov/stellar-burgers - космическая бургерная с конструктором заказов и лентой событий в реальном времени.
-* https://github.com/m-n-pavlov/web-larek - cобытийно-ориентированное веб-приложение для заказа товаров, реализованное на чистом TypeScript с использованием кастомной MVP-архитектуры.
-* https://github.com/m-n-pavlov/blog-customizer - кастомизированная через открывающуюся панель страница блога.
-* https://github.com/m-n-pavlov/mesto - социальная платформа для обмена фотографиями интересных мест с функционалом редактирования профиля и взаимодействия с карточками.
+* Платформа для взаимного обмена навыками - одностраничное веб-приложение (SPA) по модели «Я научу / Хочу научиться»&nbsp;&nbsp;[Демо](https://skills-swap-m-pavlov.vercel.app/)&nbsp;•&nbsp;[Исходный код](https://github.com/m-n-pavlov/skills-swap)
+* Сервис автоматизации заказов для сегмента HoReCa с интерактивным конструктором позиций и лентой заказов в реальном времени&nbsp;&nbsp;[Демо](https://m-n-pavlov.github.io/stellar-burgers/)&nbsp;•&nbsp;[Исходный код](https://github.com/m-n-pavlov/stellar-burgers)
+* Событийно-ориентированное веб-приложение для заказа товаров, реализованное на чистом TypeScript с использованием кастомной MVP-архитектуры&nbsp;&nbsp;[Демо](https://m-n-pavlov.github.io/web-larek/)&nbsp;•&nbsp;[Исходный код](https://github.com/m-n-pavlov/web-larek)
 
 ## 🛠️ Пет-проекты:
-* https://github.com/m-n-pavlov/christmas-menu - небольшой пет-проект с семейным Новогодним меню 2026.
+* Портфолио [Демо](https://m-n-pavlov.github.io/maksim-pavlov-portfolio/)&nbsp;•&nbsp;[Репозиторий](https://github.com/m-n-pavlov/maksim-pavlov-portfolio)
+* Небольшой пет-проект с семейным Новогодним меню 2026 [Демо](https://m-n-pavlov.github.io/christmas-menu/)&nbsp;•&nbsp;[Репозиторий](https://github.com/m-n-pavlov/christmas-menu)
